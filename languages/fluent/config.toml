@@ -1,0 +1,14 @@
+name = "Fluent Localization"
+grammar = "ftl"
+path_suffixes = ["ftl"]
+line_comments = [
+    "# ",
+    "## ",
+    "### ",
+]
+brackets = [
+    { start = "[", end = "]", close = true, newline = false }, # TODO? not_in = ["comment", "lit_string", "text"] },
+    { start = "(", end = ")", close = true, newline = false }, # TODO? not_in = ["comment", "lit_string", "text"] },
+    { start = "{", end = "}", close = true, newline = false }, # TODO? not_in = ["comment", "lit_string"] },
+    { start = "\"", end = "\"", close = true, newline = false }, # TODO? not_in = ["comment", "lit_string", "text"] },
+]

@@ -5,3 +5,7 @@ version = "0.1.0"
 authors = ["Aurora Mędrzycka <aurora@astrigera.dev>"]
 description = "Support for the Fluent localization language (projectfluent.org)"
 repository = "https://github.com/aiwenar/zed-ftl"
+
+[grammars.ftl]
+repository = "https://github.com/aiwenar/tree-sitter-ftl"
+rev = "8eee4197fe9111a9ce420007c1e10b79dfed147d"
