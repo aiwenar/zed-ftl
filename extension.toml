@@ -1,0 +1,7 @@
+schema_version = 1
+id = "zed-ftl"
+name = "Fluent localization"
+version = "0.1.0"
+authors = ["Aurora Mędrzycka <aurora@astrigera.dev>"]
+description = "Support for the Fluent localization language (projectfluent.org)"
+repository = "https://github.com/aiwenar/zed-ftl"
